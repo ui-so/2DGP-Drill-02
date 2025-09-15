@@ -20,7 +20,6 @@ while True:
         d = d - 1
         delay(0.01)
 
-
     while(x<784):
         clear_canvas_now()
         grass.draw_now(400, 30)
